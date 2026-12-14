@@ -1,0 +1,33 @@
+.hero {
+  height: 550px;
+  margin-top: -80px;
+  padding-top: 80px;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://abrakadabra.fun/uploads/posts/2022-04/1648860028_1-abrakadabra-fun-p-fon-dlya-rabochego-stola-more-plyazh-1.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  color: white;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
